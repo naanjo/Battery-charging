@@ -1,0 +1,77 @@
+<resources>
+    <string name="app_name">Charge Info</string>
+    <string name="status_charging">충전중</string>
+    <string name="status_discharging">방전중</string>
+    <string name="status_full">완충</string>
+    <string name="status_not_charging">미충전</string>
+    <string name="status_unknown">-</string>
+
+    <string name="label_power_source">전원종류</string>
+    <string name="label_voltage">전압</string>
+    <string name="label_temperature">온도</string>
+    <string name="label_current">전류</string>
+    <string name="label_current_avg">평균 전류</string>
+    <string name="label_charge_counter">남은 용량</string>
+    <string name="label_energy_counter">남은 에너지</string>
+    <string name="label_charge_time_remaining">완충 예상</string>
+    <string name="label_health">배터리 상태</string>
+    <string name="label_technology">배터리 기술</string>
+    <string name="label_present">배터리 장착</string>
+    <string name="label_cycle_count">충전 사이클</string>
+    <string name="label_capacity_level">잔량 등급</string>
+    <string name="label_battery_low">저전력 경고</string>
+    <string name="label_charging_policy">충전 정책</string>
+    <string name="label_power_save">절전 모드</string>
+    <string name="label_doze_mode">도즈 모드</string>
+    <string name="label_thermal_status">발열 상태</string>
+
+    <string name="source_ac">AC</string>
+    <string name="source_usb">USB</string>
+    <string name="source_wireless">무선</string>
+    <string name="source_dock">도크</string>
+    <string name="source_battery">배터리</string>
+
+    <string name="health_good">양호</string>
+    <string name="health_overheat">과열</string>
+    <string name="health_dead">불량</string>
+    <string name="health_over_voltage">과전압</string>
+    <string name="health_unspecified_failure">오류</string>
+    <string name="health_cold">저온</string>
+
+    <string name="present_yes">장착됨</string>
+    <string name="present_no">미장착</string>
+
+    <string name="battery_low_yes">낮음</string>
+    <string name="battery_low_no">정상</string>
+
+    <string name="capacity_critical">위험</string>
+    <string name="capacity_low">낮음</string>
+    <string name="capacity_normal">보통</string>
+    <string name="capacity_high">높음</string>
+    <string name="capacity_full">최고</string>
+
+    <string name="policy_default">일반</string>
+    <string name="policy_adaptive_aon">적응형</string>
+    <string name="policy_adaptive_ac">적응형 AC</string>
+    <string name="policy_adaptive_longlife">수명 보호</string>
+
+    <string name="toggle_on">켜짐</string>
+    <string name="toggle_off">꺼짐</string>
+    <string name="doze_active">활성</string>
+    <string name="doze_inactive">비활성</string>
+
+    <string name="thermal_none">정상</string>
+    <string name="thermal_light">주의</string>
+    <string name="thermal_moderate">보통</string>
+    <string name="thermal_severe">심각</string>
+    <string name="thermal_critical">위험</string>
+    <string name="thermal_emergency">긴급</string>
+    <string name="thermal_shutdown">종료</string>
+
+    <string name="format_cycle_count">%1$d회</string>
+    <string name="format_charge_hours_minutes">%1$d시간 %2$d분</string>
+    <string name="format_charge_hours">%1$d시간</string>
+    <string name="format_charge_minutes">%1$d분</string>
+    <string name="charge_time_less_than_minute">1분 미만</string>
+    <string name="value_unavailable">-</string>
+</resources>
